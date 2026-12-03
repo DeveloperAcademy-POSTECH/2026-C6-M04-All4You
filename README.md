@@ -1,6 +1,6 @@
 <div align="center">
 
-![FIRELINE — 현장의 기록을 하나의 도면으로](docs/images/readme-cover.png)
+![FIRELINE — 현장의 기록을 하나의 도면으로](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/readme-cover.png)
 
 ### 현장의 기록을, 하나의 도면으로.
 
@@ -23,12 +23,7 @@
 
 사건 등록부터 도면 작성, 현장 기록, 도면 이미지 저장까지. 하나의 iPad에서 조사 흐름을 이어갑니다.
 
-<details>
-<summary><strong>FIRELINE 제품 소개 이미지 보기</strong></summary>
-
-![FIRELINE 제품 소개 — 디지털 도면으로 현장을 재구성하고 조사 정보를 연결](docs/images/product-overview.png)
-
-</details>
+![FIRELINE 제품 소개 — 디지털 도면으로 현장을 재구성하고 조사 정보를 연결](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/product-overview.png)
 
 <br>
 
@@ -36,7 +31,7 @@
 
 ### 01. 손그림 평면도를 2D·3D 도면으로
 
-![손그림 평면도를 가져와 2D·3D 도면으로 변환하고 편집하는 화면](docs/images/feature-floorplan.png)
+![손그림 평면도를 가져와 2D·3D 도면으로 변환하고 편집하는 화면](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/feature-floorplan.png)
 
 기존 스케치나 도면 이미지를 불러오거나, 손가락·Apple Pencil로 직접 그려 디지털 도면을 준비합니다. 벽과 꼭짓점을 조정하고 문·창문, 공간·가구 라벨을 배치할 수 있습니다.
 
@@ -51,7 +46,7 @@
 
 ### 02. 화재 현장에서 바로 공간 스캔
 
-![RoomPlan으로 화재 현장의 공간 구조를 스캔하는 화면](docs/images/feature-roomplan.png)
+![RoomPlan으로 화재 현장의 공간 구조를 스캔하는 화면](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/feature-roomplan.png)
 
 RoomPlan으로 현장 구조를 스캔해 도면으로 정리하고, 결과를 2D·3D로 확인합니다. 스캔 기능은 LiDAR를 지원하고 RoomPlan을 사용할 수 있는 iPad 실기기에서 이용할 수 있습니다.
 
@@ -59,7 +54,7 @@ RoomPlan으로 현장 구조를 스캔해 도면으로 정리하고, 결과를 2
 
 ### 03. 사진을 촬영 위치·방향과 함께 확인
 
-![공간별 현장 사진과 도면 위 촬영 위치·방향을 함께 확인하는 화면](docs/images/feature-photo-location.png)
+![공간별 현장 사진과 도면 위 촬영 위치·방향을 함께 확인하는 화면](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/feature-photo-location.png)
 
 현장 사진을 도면의 위치와 연결하고 촬영 방향을 확인합니다. 장소별 앨범과 북마크로 필요한 사진을 모아 보며, 사진이 담고 있는 공간적 맥락을 함께 살펴볼 수 있습니다.
 
@@ -67,7 +62,7 @@ RoomPlan으로 현장 구조를 스캔해 도면으로 정리하고, 결과를 2
 
 ### 04. 발화지점과 판단 근거를 현장 정보에 연결
 
-![도면 위 발화지점과 사진을 연결해 조사 메모를 작성하는 화면](docs/images/feature-investigation-memo.png)
+![도면 위 발화지점과 사진을 연결해 조사 메모를 작성하는 화면](https://raw.githubusercontent.com/DeveloperAcademy-POSTECH/2026-C6-M04-All4You/ed0bb76253fc119835cd6a32ec81fe245f3f8ca9/docs/images/feature-investigation-memo.png)
 
 발화지점, 전기 설비, 피해자 위치를 스탬프로 표시하고 세부 정보를 남깁니다. 위치 기반 메모에 사진과 발화지점을 연결해, 원인에 대한 가설과 판단 근거를 정리합니다.
 
